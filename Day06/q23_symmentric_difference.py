@@ -18,4 +18,4 @@ qa = {
 
 member = engineering.symmetric_difference(qa)
 
-print("Members of both departments are: ", member)
+print("Unique Department Members: ", member)
