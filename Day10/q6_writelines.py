@@ -9,4 +9,7 @@ lines = [
 ]
 
 with open("student.txt", "w") as file:
+    
+    # Writes all list items into the file.
+    
     file.writelines(lines)

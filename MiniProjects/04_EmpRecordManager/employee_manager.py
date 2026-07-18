@@ -2,6 +2,8 @@
 # Project Name : Employee Record Manager
 # Author       : Kuldeep Girase
 # Description  : A CRUD application to manage employee records using file handling.
+# --------------------------------------
+
 
 # Keeps showing the menu until the user chooses Exit.
 while True:
