@@ -1,5 +1,8 @@
 # This function adds two numbers and returns the reult.
 
+# Displays the current value of the special __name__ variable.
+print(f"calculator.py __name-- = {__name__}")
+
 def add(a, b):
     return a + b
 
